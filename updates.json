@@ -1,28 +1,28 @@
 [
   {
-    "draft": false,
     "prerelease": false,
-    "tag_name": "v1.0.13",
     "assets": [
       {
-        "name": "ARX-Setup-1.0.13.exe",
         "digest": "sha256:eb9d830af222143803db11c3f64b6666275154a9978354331ab31bad499fdc7c",
+        "state": "uploaded",
         "size": 63398467,
-        "state": "uploaded"
+        "name": "ARX-Setup-1.0.13.exe"
       }
-    ]
+    ],
+    "draft": false,
+    "tag_name": "v1.0.13"
   },
   {
-    "draft": false,
     "prerelease": true,
-    "tag_name": "v1.1.10-beta",
     "assets": [
       {
-        "name": "ARX-Beta-Setup-1.1.10-beta.exe",
-        "digest": "sha256:12c5b56fbb79030e47daaef313c33e4b0077c8f90bd1660243300d4b44cef569",
-        "size": 77407660,
-        "state": "uploaded"
+        "digest": "sha256:992eba3ad57f2fdcba9eae0ebf786e43f8599f9dd722833d9c5eadbf51061e53",
+        "state": "uploaded",
+        "size": 95986145,
+        "name": "ARX-Beta-Setup-1.1.11-beta.exe"
       }
-    ]
+    ],
+    "draft": false,
+    "tag_name": "v1.1.11-beta"
   }
 ]
