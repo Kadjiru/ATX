@@ -17,12 +17,12 @@
     "draft": false,
     "assets": [
       {
-        "name": "ARX-Beta-Setup-1.1.16-beta.exe",
+        "name": "ARX-Beta-Setup-1.1.17-beta.exe",
         "state": "uploaded",
-        "digest": "sha256:7cd3739ef92dcc04f0d969b6ee39702405f00940aebf51b2e59f2bb549dc3fe0",
-        "size": 96025561
+        "digest": "sha256:7d114dc09f35f1a174d35c6d884efd43fd2744e0ad959c2d492dccdf8ee5d210",
+        "size": 96028907
       }
     ],
-    "tag_name": "v1.1.16-beta"
+    "tag_name": "v1.1.17-beta"
   }
 ]
