@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0b1315">
-  <meta name="description" content="ARX is a Windows companion for Aion 2 Global with a DPS overlay, combat reports, expedition tracking, an atlas, boss timers, and character builds.">
+  <meta name="description" content="ARX is a Windows companion for Aion 2 Global with a DPS overlay, combat reports, expedition tracking, an atlas, boss timers, character builds, and nine palettes with three interface styles in Beta.">
   <title>ARX — Aion 2 Global Companion</title>
   <link rel="icon" href="assets/arx.svg" type="image/svg+xml">
   <link rel="alternate" hreflang="ru" href="./">
-  <link rel="stylesheet" href="style.css?v=6">
+  <link rel="stylesheet" href="style.css?v=7">
   <script src="downloads.js?v=5" defer></script>
 </head>
 <body>
@@ -18,6 +18,7 @@
       <a class="brand" href="#top" aria-label="ARX home"><img src="assets/arx.svg" width="34" height="34" alt=""> ARX</a>
       <nav aria-label="Site navigation">
         <a href="#features">Features</a>
+        <a href="#themes">Themes</a>
         <a href="#changelog">What’s new</a>
         <a href="#setup">Setup</a>
         <a class="nav-action" href="#links">Download &amp; guide <span aria-hidden="true">↘</span></a>
@@ -44,8 +45,8 @@
           <p class="platform"><strong data-release-version="stable">ARX 1.0.14 Stable</strong> <span></span> WINDOWS x64 <span></span> GPL-3.0</p>
         </div>
         <figure class="hero-shot">
-          <img src="assets/analysis-1113-en.png" width="1340" height="900" alt="ARX combat report with a damage timeline and party statistics">
-          <figcaption><span class="dot"></span> Combat report <span class="caption-note">Demo encounter · 1.1.13 Beta</span></figcaption>
+          <img width="1340" height="900" src="assets/analysis-1114-en.png" alt="ARX combat report with a damage timeline and party statistics">
+          <figcaption><span class="dot"></span> Combat report <span class="caption-note">Demo encounter · 1.1.14 Beta</span></figcaption>
         </figure>
       </div>
     </section>
@@ -56,7 +57,7 @@
         <article>
           <p class="feature-index">01 / MONITOR</p>
           <h3>DPS and combat overlay</h3>
-          <p>View personal and party DPS, total damage, and each player’s contribution. Show your own stats or the entire party in the in-game overlay, and adjust its density and opacity.</p>
+          <p>View personal and party DPS, total damage, and each player’s contribution. In Beta 1.1.14, new monitor, HUD, and report measurements count confirmed bosses only. Normal enemies are excluded; training dummies use a separate practice measurement. Show your own stats or the entire party in the in-game overlay, and adjust its density and opacity.</p>
         </article>
         <article>
           <p class="feature-index">02 / REPORTS</p>
@@ -85,22 +86,22 @@
           <p class="eyebrow"><span class="dot"></span> WORLD &amp; SESSION</p>
           <h2 id="world-title">Explore Atreia</h2>
           <dl class="detail-list">
-            <div><dt>Atlas and minimap</dt><dd>Stable 1.0.14 includes detailed offline maps of Altgard, Verteron, and the Lower Abyss, with a separate road layer. Search in English or Russian, mark discoveries, and save routes per zone and layer. Routes also appear on the in-game minimap. Other zones still use approximate terrain.</dd></div>
+            <div><dt>Atlas and minimap</dt><dd>Stable 1.0.14 includes detailed offline maps of Altgard, Verteron, and the Lower Abyss, with a separate road layer. Search in English or Russian, mark discoveries, and save routes per zone and layer. Routes also appear on the in-game minimap. Other zones still use approximate terrain. Beta 1.1.14 recalibrates Altgard’s scale and marker offsets against seven in-game teleports. The map and markers share one coordinate transform; progress is preserved.</dd></div>
             <div><dt>World bosses</dt><dd>Show a selected boss’s timer in a separate overlay. Enable an audio alert when ARX receives the timing from the game.</dd></div>
             <div><dt>Progress and tasks</dt><dd>Track daily and weekly progress, keep a task list, and log Kinah. Confirmed wins count toward linked expedition goals.</dd></div>
           </dl>
         </div>
         <figure class="map-shots">
-          <img class="atlas" src="assets/atlas-1113-en.png" width="1340" height="900" loading="lazy" alt="The ARX atlas with teleport markers in Altgard">
-          <img class="minimap" src="assets/hud-atlas-1113-en.png" width="388" height="500" loading="lazy" alt="The minimap overlay with a selected marker in Altgard">
-          <figcaption>Atlas and minimap overlay · 1.1.13 Beta</figcaption>
+          <img width="1340" height="900" class="atlas" src="assets/atlas-1114-en.png" loading="lazy" alt="The ARX atlas with teleport markers in Altgard">
+          <img width="388" height="500" class="minimap" src="assets/hud-atlas-1114-en.png" loading="lazy" alt="The minimap overlay with a selected marker in Altgard">
+          <figcaption>Atlas and minimap overlay · 1.1.14 Beta</figcaption>
         </figure>
       </div>
     </section>
     <section class="wrap split reference" aria-labelledby="reference-title">
       <figure class="reference-shot">
-        <img src="assets/pets-1113-en.png" width="1340" height="900" loading="lazy" alt="ARX pet card with habitats, ownership bonuses, and upgrade costs">
-        <figcaption>Pet cards and soul goals · 1.1.13 Beta</figcaption>
+        <img width="1340" height="900" src="assets/pets-1114-en.png" loading="lazy" alt="ARX pet card with habitats, ownership bonuses, and upgrade costs">
+        <figcaption>Pet cards and soul goals · 1.1.14 Beta</figcaption>
       </figure>
       <div>
         <p class="eyebrow"><span class="dot"></span> REFERENCE</p>
@@ -108,29 +109,40 @@
         <dl class="detail-list">
           <div><dt>Builds for eight classes</dt><dd>Solo and group PvE builds cover stat priorities, skills, stigmas, and opening moves.</dd></div>
           <div><dt>Encounter guides</dt><dd>Review encounter preparation, mechanic cues, role assignments, and common mistakes across expeditions and other PvE activities.</dd></div>
-          <div><dt>Pets and crafting</dt><dd>Track pet soul goals per saved character and filter the catalog to show tracked pets. Save build notes and recipes, combine missing materials in a shopping list, and add them to session tasks.</dd></div>
+          <div><dt>Pets and crafting</dt><dd>Track pet soul goals per saved character and filter the catalog to show tracked pets. Save build notes and recipes, combine missing materials in a shopping list, and add them to session tasks. In Beta 1.1.14, the loot log merges repeated items and shows collection rate and estimated value. Open matching recipes from a material, or fill the calculator with session materials and latest prices. Entry is manual; resource spending is not deducted automatically, and estimated loot value stays separate from trade income.</dd></div>
         </dl>
       </div>
     </section>
-    <section class="wrap split reference" aria-labelledby="appearance-title">
-      <figure class="reference-shot">
-        <img src="assets/settings-1113-en.png" width="1340" height="900" loading="lazy" alt="ARX settings with appearance, language, and combat HUD controls">
-        <figcaption>Appearance, language, and HUD settings · 1.1.13 Beta</figcaption>
-      </figure>
-      <div>
-        <p class="eyebrow"><span class="dot"></span> SETTINGS</p>
-        <h2 id="appearance-title">Customize ARX</h2>
-        <dl class="detail-list">
-          <div><dt>Five color palettes</dt><dd>Choose Atreia, Abyss, Ember, Frost, or Graphite. Set the app and HUD palettes independently, or select “Match app”.</dd></div>
-          <div><dt>Russian and English</dt><dd>Choose a language in Settings → Language, save, and restart ARX. The selection applies to the main app, HUDs, and built-in reference pages.</dd></div>
-          <div><dt>Interact with locked overlays</dt><dd>Hold <kbd>Alt</kbd> to use the controls or drag a locked HUD by its title bar. Release it to restore click-through.</dd></div>
-        </dl>
+    <section class="wrap reference themes" id="themes" aria-labelledby="appearance-title">
+      <div class="split">
+        <figure class="reference-shot"><img width="1340" height="900" src="assets/settings-1114-en.png" loading="lazy" alt="ARX appearance settings"><figcaption>Appearance, language, and HUD · 1.1.14 Beta</figcaption></figure>
+        <div><p class="eyebrow">APPEARANCE / BETA 1.1.14</p><h2 id="appearance-title">Nine palettes. Three styles.</h2><p class="network-copy">Beta 1.1.14 lets you choose separate palettes for the app and all HUD windows. Four new palettes join the original five.</p><dl class="detail-list"><div><dt>How to customize</dt><dd>Open Settings → Appearance and choose App theme, HUD theme, and Interface style. Preview your combination before applying it.</dd></div><div><dt>Separate app and HUD palettes</dt><dd>Choose different palettes or set the HUD to “Match app”. Interface style applies to both the app and HUDs. Click “Apply themes” to update open windows and save your choices.</dd></div><div><dt>Stable and Beta</dt><dd>Stable 1.0.14 includes five palettes: Atreia, Abyss, Ember, Frost, and Graphite. Four additional palettes and the style selector are available in Beta 1.1.14.</dd></div></dl></div>
       </div>
+      <div class="palette-grid"><article class="palette-card" style="--sample-base:#0C1518;--sample-surface:#142327;--sample-accent:#85EACA"><div class="palette-colors" aria-hidden="true"><i></i><i></i><i></i></div><h3>Atreia</h3><p>Stable and Beta</p></article>
+<article class="palette-card" style="--sample-base:#141225;--sample-surface:#211D35;--sample-accent:#C3ACFF"><div class="palette-colors" aria-hidden="true"><i></i><i></i><i></i></div><h3>Abyss</h3><p>Stable and Beta</p></article>
+<article class="palette-card" style="--sample-base:#1C120E;--sample-surface:#2A1B16;--sample-accent:#FFAD83"><div class="palette-colors" aria-hidden="true"><i></i><i></i><i></i></div><h3>Ember</h3><p>Stable and Beta</p></article>
+<article class="palette-card" style="--sample-base:#0D1826;--sample-surface:#152637;--sample-accent:#9CDDFF"><div class="palette-colors" aria-hidden="true"><i></i><i></i><i></i></div><h3>Frost</h3><p>Stable and Beta</p></article>
+<article class="palette-card" style="--sample-base:#15171A;--sample-surface:#202327;--sample-accent:#E0EBF5"><div class="palette-colors" aria-hidden="true"><i></i><i></i><i></i></div><h3>Graphite</h3><p>Stable and Beta</p></article>
+<article class="palette-card" style="--sample-base:#111315;--sample-surface:#1C1E21;--sample-accent:#EAC78A"><div class="palette-colors" aria-hidden="true"><i></i><i></i><i></i></div><h3>Obsidian</h3><p>New in Beta</p></article>
+<article class="palette-card" style="--sample-base:#111824;--sample-surface:#1C2736;--sample-accent:#ABC9FF"><div class="palette-colors" aria-hidden="true"><i></i><i></i><i></i></div><h3>Moonstone</h3><p>New in Beta</p></article>
+<article class="palette-card" style="--sample-base:#1C131C;--sample-surface:#2B202D;--sample-accent:#F4B3D4"><div class="palette-colors" aria-hidden="true"><i></i><i></i><i></i></div><h3>Sakura</h3><p>New in Beta</p></article>
+<article class="palette-card" style="--sample-base:#101A17;--sample-surface:#1B2B25;--sample-accent:#BBDE9D"><div class="palette-colors" aria-hidden="true"><i></i><i></i><i></i></div><h3>Evergreen</h3><p>New in Beta</p></article>
+</div>
+      <h3 class="theme-subtitle">Three interface styles</h3>
+      <div class="feature-grid"><article><h3>Soft</h3><p>Generous rounding and spacious padding.</p></article><article><h3>Precise</h3><p>Subtle rounding and clearly defined edges.</p></article><article><h3>Compact</h3><p>Denser cards and controls.</p></article></div>
+      <h3 class="theme-subtitle">New palettes on the HUD</h3>
+      <p class="network-copy">Demo HUD screenshots from Beta 1.1.14.</p>
+      <div class="theme-gallery"><figure class="reference-shot"><img width="405" height="406" src="assets/theme-obsidian-1114-en.png" loading="lazy" alt="ARX demo HUD in the Obsidian theme"><figcaption>Obsidian · 1.1.14 Beta</figcaption></figure>
+<figure class="reference-shot"><img width="405" height="406" src="assets/theme-moonstone-1114-en.png" loading="lazy" alt="ARX demo HUD in the Moonstone theme"><figcaption>Moonstone · 1.1.14 Beta</figcaption></figure>
+<figure class="reference-shot"><img width="405" height="406" src="assets/theme-sakura-1114-en.png" loading="lazy" alt="ARX demo HUD in the Sakura theme"><figcaption>Sakura · 1.1.14 Beta</figcaption></figure>
+<figure class="reference-shot"><img width="405" height="406" src="assets/theme-evergreen-1114-en.png" loading="lazy" alt="ARX demo HUD in the Evergreen theme"><figcaption>Evergreen · 1.1.14 Beta</figcaption></figure>
+</div>
+      <dl class="detail-list"><div><dt>Russian and English</dt><dd>Choose a language in Settings, save, and restart ARX.</dd></div><div><dt>Interact with a locked HUD</dt><dd>Hold Alt to use or move the HUD. Release Alt to restore click-through.</dd></div></dl>
     </section>
-    <section class="wrap split reference" aria-labelledby="rift-title">
+<section class="wrap split reference" aria-labelledby="rift-title">
       <figure class="reference-shot">
-        <img src="assets/hud-rift-1113-en.png" width="365" height="193" loading="lazy" alt="Dimensional Rift HUD showing a sample countdown and opening time">
-        <figcaption>Sample scheduled countdown · 1.1.13 Beta</figcaption>
+        <img width="365" height="193" src="assets/hud-rift-1114-en.png" loading="lazy" alt="Dimensional Rift HUD showing a sample countdown and opening time">
+        <figcaption>Sample scheduled countdown · 1.1.14 Beta</figcaption>
       </figure>
       <div>
         <p class="eyebrow"><span class="dot"></span> EVENTS</p>
@@ -140,8 +152,8 @@
     </section>
     <section class="wrap split reference" aria-labelledby="network-title">
       <figure class="reference-shot">
-        <img src="assets/network-connection-1113-en.png" width="1340" height="900" loading="lazy" alt="ARX 1.1.13 Beta Connection tab">
-        <figcaption>Connection · 1.1.13 Beta</figcaption>
+        <img width="1340" height="900" src="assets/network-connection-1114-en.png" loading="lazy" alt="ARX 1.1.14 Beta Connection tab">
+        <figcaption>Connection · 1.1.14 Beta</figcaption>
       </figure>
       <div>
         <h2 id="network-title">SOCKS5 inside ARX Beta</h2>
@@ -173,6 +185,11 @@
     <section class="wrap changelog" id="changelog" aria-labelledby="changelog-title">
       <p class="eyebrow"><span class="dot"></span> RELEASE HISTORY</p>
       <h2 id="changelog-title">What’s new</h2>
+      <article class="release" id="release-1-1-14">
+        <header class="release-header"><div><p class="feature-index">ARX 1.1.14 BETA</p><h3>Themes, loot, and boss combat statistics</h3></div><time datetime="2026-11-29">November 29, 2026</time></header>
+        <p>Four new palettes—Obsidian, Moonstone, Sakura, and Evergreen—and Soft, Precise, and Compact styles, with previews and saved choices. The loot log merges items and shows quantity, collection rate, and estimated value, with links to recipes and the calculator. Unknown prices are distinct from zero; fractional prices are supported. Altgard is recalibrated against seven teleports, correcting scale and marker offsets. The map, routes, and point selection share one coordinate transform. New measurements count damage to confirmed bosses only; training dummies use a separate practice measurement. Existing reports and progress are preserved.</p><p>Loot entry is manual: collected quantities do not account for resource spending. Check remaining stock yourself. Estimated loot value is separate from trade income.</p>
+        <a class="release-link" href="https://github.com/Kadjiru/ATX/releases/tag/v1.1.14-beta">View release on GitHub</a>
+      </article>
       <article class="release" id="release-1-1-13">
         <header class="release-header">
           <div><p class="feature-index">ARX 1.1.13 BETA</p><h3>Healing and party support</h3></div>
@@ -325,8 +342,8 @@
         </header>
         <p>The first-run wizard checks Npcap, network adapters, and game detection. Reopen it in the Aion 2 connection settings. Diagnostics explain the current status and let you copy a summary or preview the JSON.</p>
         <figure class="reference-shot release-preview">
-          <img src="assets/connection-1113-en.png" width="620" height="620" loading="lazy" alt="Aion 2 connection wizard with the diagnostics preview open">
-          <figcaption>Connection diagnostics in 1.1.13 Beta</figcaption>
+          <img width="620" height="620" src="assets/connection-1114-en.png" loading="lazy" alt="Aion 2 connection wizard with the diagnostics preview open">
+          <figcaption>Connection diagnostics in 1.1.14 Beta</figcaption>
         </figure>
         <a class="release-link" href="https://github.com/Kadjiru/ATX/releases/tag/v1.1.1-beta">View release on GitHub <span aria-hidden="true">↗</span></a>
       </article>
@@ -457,12 +474,12 @@
         <article>
           <div>
             <h3>Beta</h3>
-            <p><span data-release-version="beta">ARX 1.1.13 Beta</span> for Windows x64</p>
-            <p>New observed-healing breakdowns by player and skill, anonymous support exports, and connection tools. Beta builds may contain bugs.</p>
+            <p><span data-release-version="beta">ARX 1.1.14 Beta</span> for Windows x64</p>
+            <p>Nine palettes, three interface styles, a linked loot log and crafting calculator, recalibrated Altgard maps, and boss-only combat measurements. Beta builds may contain bugs.</p>
           </div>
           <div class="download-actions">
-            <a class="button secondary" href="https://github.com/Kadjiru/ATX/releases/download/v1.1.13-beta/ARX-Beta-Setup-1.1.13-beta.exe" data-channel="beta" data-download="installer">EXE installer <span aria-hidden="true">↓</span></a>
-            <a class="button secondary" href="https://github.com/Kadjiru/ATX/releases/download/v1.1.13-beta/ARX-1.1.13-beta-win-x64.zip" data-channel="beta" data-download="portable">Portable ZIP <span aria-hidden="true">↓</span></a>
+            <a class="button secondary" href="https://github.com/Kadjiru/ATX/releases/download/v1.1.14-beta/ARX-Beta-Setup-1.1.14-beta.exe" data-channel="beta" data-download="installer">EXE installer <span aria-hidden="true">↓</span></a>
+            <a class="button secondary" href="https://github.com/Kadjiru/ATX/releases/download/v1.1.14-beta/ARX-1.1.14-beta-win-x64.zip" data-channel="beta" data-download="portable">Portable ZIP <span aria-hidden="true">↓</span></a>
           </div>
         </article>
         <article id="steam">

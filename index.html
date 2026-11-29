@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0b1315">
-  <meta name="description" content="ARX — помощник для Aion 2 Global на Windows. DPS и HUD, разбор боёв, экспедиции, атлас, карточки питомцев, билды и пять тем оформления.">
+  <meta name="description" content="ARX — помощник для Aion 2 Global на Windows. DPS и HUD, разбор боёв, экспедиции, атлас, карточки питомцев, билды, девять палитр и три стиля интерфейса в Beta.">
   <title>ARX — помощник для Aion 2 Global</title>
   <link rel="icon" href="assets/arx.svg" type="image/svg+xml">
   <link rel="alternate" hreflang="en" href="en.html">
-  <link rel="stylesheet" href="style.css?v=6">
+  <link rel="stylesheet" href="style.css?v=7">
   <script src="downloads.js?v=5" defer></script>
 </head>
 <body>
@@ -18,6 +18,7 @@
       <a class="brand" href="#top" aria-label="ARX, начало страницы"><img src="assets/arx.svg" width="34" height="34" alt=""> ARX</a>
       <nav aria-label="Разделы сайта">
         <a href="#features">Возможности</a>
+        <a href="#themes">Темы</a>
         <a href="#changelog">Что нового</a>
         <a href="#setup">Установка</a>
         <a class="nav-action" href="#links">Скачать и гайд <span aria-hidden="true">↘</span></a>
@@ -44,8 +45,8 @@
           <p class="platform"><strong data-release-version="stable">ARX 1.0.14 Stable</strong> <span></span> WINDOWS x64 <span></span> GPL-3.0</p>
         </div>
         <figure class="hero-shot">
-          <img src="assets/analysis-1113-ru.png" width="1340" height="900" alt="Боевой отчёт ARX с графиком урона и статистикой группы">
-          <figcaption><span class="dot"></span> Разбор боя <span class="caption-note">Демонстрация · 1.1.13 Beta</span></figcaption>
+          <img width="1340" height="900" src="assets/analysis-1114-ru.png" alt="Боевой отчёт ARX с графиком урона и статистикой группы">
+          <figcaption><span class="dot"></span> Разбор боя <span class="caption-note">Демонстрация · 1.1.14 Beta</span></figcaption>
         </figure>
       </div>
     </section>
@@ -56,7 +57,7 @@
         <article>
           <p class="feature-index">01 / МОНИТОР</p>
           <h3>DPS и боевой HUD</h3>
-          <p>Смотрите личный и групповой DPS, общий урон и вклад участников. Настройте HUD на себя или всю группу, выберите плотность и прозрачность. Удерживайте Alt, чтобы управлять закреплённым окном мышью.</p>
+          <p>Смотрите личный и групповой DPS, общий урон и вклад участников. В Beta 1.1.14 новые измерения монитора, HUD и отчётов учитывают только подтверждённых боссов; обычные мобы исключены, манекены доступны в отдельном тренировочном замере. Настройте HUD на себя или всю группу, выберите плотность и прозрачность. Удерживайте Alt, чтобы управлять закреплённым окном мышью.</p>
         </article>
         <article>
           <p class="feature-index">02 / ОТЧЁТЫ</p>
@@ -85,22 +86,22 @@
           <p class="eyebrow"><span class="dot"></span> МИР И СЕССИЯ</p>
           <h2 id="world-title">Атрея под рукой</h2>
           <dl class="detail-list">
-            <div><dt>Атлас и миникарта</dt><dd>В Stable 1.0.14 доступны подробные офлайн-карты Альтгарда, Бертрона и Нижней Бездны с отдельным дорожным слоем. Ищите точки на русском или английском, отмечайте находки и сохраняйте маршруты для каждой зоны и слоя. Маршрут виден и в миникарте поверх игры. Другие зоны пока используют приближённый рельеф.</dd></div>
+            <div><dt>Атлас и миникарта</dt><dd>В Stable 1.0.14 доступны подробные офлайн-карты Альтгарда, Бертрона и Нижней Бездны с отдельным дорожным слоем. Ищите точки на русском или английском, отмечайте находки и сохраняйте маршруты для каждой зоны и слоя. Маршрут виден и в миникарте поверх игры. Другие зоны пока используют приближённый рельеф. В Beta 1.1.14 масштаб и смещение Альтгарда сверены по семи игровым телепортам, карта и метки используют единое преобразование координат; прогресс сохраняется.</dd></div>
             <div><dt>Мировые боссы</dt><dd>Вынесите таймер выбранного босса в отдельный HUD. Когда ARX получает время от игры, можно включить звуковое напоминание.</dd></div>
             <div><dt>Прогресс и задачи</dt><dd>Ведите дневные и недельные счётчики, список задач и журнал кина. Подтверждённая победа засчитывается в привязанную цель экспедиции.</dd></div>
           </dl>
         </div>
         <figure class="map-shots">
-          <img class="atlas" src="assets/atlas-1113-ru.png" width="1340" height="900" loading="lazy" alt="Атлас ARX с телепортами Альтгарда">
-          <img class="minimap" src="assets/hud-atlas-1113-ru.png" width="388" height="500" loading="lazy" alt="Миникарта ARX с выбранной точкой в Альтгарде">
-          <figcaption>Атлас и миникарта · 1.1.13 Beta</figcaption>
+          <img width="1340" height="900" class="atlas" src="assets/atlas-1114-ru.png" loading="lazy" alt="Атлас ARX с телепортами Альтгарда">
+          <img width="388" height="500" class="minimap" src="assets/hud-atlas-1114-ru.png" loading="lazy" alt="Миникарта ARX с выбранной точкой в Альтгарде">
+          <figcaption>Атлас и миникарта · 1.1.14 Beta</figcaption>
         </figure>
       </div>
     </section>
     <section class="wrap split reference" aria-labelledby="reference-title">
       <figure class="reference-shot">
-        <img src="assets/pets-1113-ru.png" width="1340" height="900" loading="lazy" alt="Карточка питомца с регионами, бонусами и стоимостью улучшений">
-        <figcaption>Цели и карточки питомцев · 1.1.13 Beta</figcaption>
+        <img width="1340" height="900" src="assets/pets-1114-ru.png" loading="lazy" alt="Карточка питомца с регионами, бонусами и стоимостью улучшений">
+        <figcaption>Цели и карточки питомцев · 1.1.14 Beta</figcaption>
       </figure>
       <div>
         <p class="eyebrow"><span class="dot"></span> СПРАВОЧНИК</p>
@@ -109,29 +110,40 @@
           <div><dt>Билды для восьми классов</dt><dd>PvE-варианты для соло и группы с приоритетами характеристик, навыками, стигмами и первыми действиями в бою.</dd></div>
           <div><dt>Гайды по механикам</dt><dd>Подготовка, сигналы механик, действия по ролям и частые ошибки в экспедициях, Кошмарах, Возвышении, Преодолении и рейде Лудры.</dd></div>
           <div><dt>Карточки питомцев</dt><dd>Ищите питомцев по имени, региону или семейству. Сохраняйте цели по душам отдельно для каждого персонажа и включайте фильтр «Только с целью». Прежние записи доступны в «Общие цели».</dd></div>
-          <div><dt>Мастерская</dt><dd>Сохраняйте заметки и рецепты для билдов, собирайте список недостающих материалов и переносите покупки в задачи сессии. Дата среза данных указана в приложении.</dd></div>
+          <div><dt>Мастерская</dt><dd>Сохраняйте заметки и рецепты для билдов, собирайте список недостающих материалов и переносите покупки в задачи сессии. Дата среза данных указана в приложении. В Beta 1.1.14 журнал добычи объединяет повторные записи предмета, показывает темп сбора и оценку стоимости. Из материала можно перейти к рецептам, а калькулятор заполнить собранными за сессию материалами и последними ценами. Учёт ручной; расход ресурсов не вычитается автоматически, оценка добычи хранится отдельно от дохода от сделок.</dd></div>
         </dl>
       </div>
     </section>
-    <section class="wrap split reference" aria-labelledby="appearance-title">
-      <figure class="reference-shot">
-        <img src="assets/settings-1113-ru.png" width="1340" height="900" loading="lazy" alt="Настройки ARX с выбором темы, языка и параметров боевого HUD">
-        <figcaption>Оформление, язык и HUD · 1.1.13 Beta</figcaption>
-      </figure>
-      <div>
-        <p class="eyebrow"><span class="dot"></span> НАСТРОЙКИ</p>
-        <h2 id="appearance-title">Настройте ARX под себя</h2>
-        <dl class="detail-list">
-          <div><dt>Пять цветовых тем</dt><dd>«Атрея», «Бездна», «Жар», «Иней» и «Графит». Выберите темы приложения и HUD отдельно или свяжите их пунктом «Как в приложении». Кнопка «Применить темы» сразу обновляет открытые окна.</dd></div>
-          <div><dt>Русский и английский</dt><dd>Откройте «Настройки → Язык / Language», выберите язык, сохраните изменения и перезапустите ARX. Выбор применяется к клиенту, HUD и встроенным справочникам.</dd></div>
-          <div><dt>Управление закреплёнными окнами</dt><dd>Удерживайте <kbd>Alt</kbd>, чтобы нажать кнопку HUD или переместить его за заголовок. После отпускания Alt закреплённый HUD снова передаёт щелчки игре.</dd></div>
-        </dl>
+    <section class="wrap reference themes" id="themes" aria-labelledby="appearance-title">
+      <div class="split">
+        <figure class="reference-shot"><img width="1340" height="900" src="assets/settings-1114-ru.png" loading="lazy" alt="Настройки оформления ARX"><figcaption>Оформление, язык и HUD · 1.1.14 Beta</figcaption></figure>
+        <div><p class="eyebrow">ОФОРМЛЕНИЕ / BETA 1.1.14</p><h2 id="appearance-title">Девять палитр. Три стиля.</h2><p class="network-copy">В Beta 1.1.14 оформление можно подобрать отдельно для приложения и всех HUD. Четыре новые палитры дополняют привычные пять.</p><dl class="detail-list"><div><dt>Как настроить</dt><dd>Откройте «Настройки → Оформление», выберите «Тему приложения», «Тему HUD» и «Стиль интерфейса». Предпросмотр покажет выбранное сочетание до применения.</dd></div><div><dt>Приложение и HUD отдельно</dt><dd>Назначьте разные палитры или выберите для HUD «Как в приложении». Стиль применяется и к приложению, и к HUD. Нажмите «Применить темы», чтобы обновить открытые окна и сохранить выбор.</dd></div><div><dt>Stable и Beta</dt><dd>В Stable 1.0.14 доступны пять палитр: Атрея, Бездна, Жар, Иней и Графит. Четыре дополнительные палитры и выбор стиля доступны в Beta 1.1.14.</dd></div></dl></div>
       </div>
+      <div class="palette-grid"><article class="palette-card" style="--sample-base:#0C1518;--sample-surface:#142327;--sample-accent:#85EACA"><div class="palette-colors" aria-hidden="true"><i></i><i></i><i></i></div><h3>Атрея</h3><p>Stable и Beta</p></article>
+<article class="palette-card" style="--sample-base:#141225;--sample-surface:#211D35;--sample-accent:#C3ACFF"><div class="palette-colors" aria-hidden="true"><i></i><i></i><i></i></div><h3>Бездна</h3><p>Stable и Beta</p></article>
+<article class="palette-card" style="--sample-base:#1C120E;--sample-surface:#2A1B16;--sample-accent:#FFAD83"><div class="palette-colors" aria-hidden="true"><i></i><i></i><i></i></div><h3>Жар</h3><p>Stable и Beta</p></article>
+<article class="palette-card" style="--sample-base:#0D1826;--sample-surface:#152637;--sample-accent:#9CDDFF"><div class="palette-colors" aria-hidden="true"><i></i><i></i><i></i></div><h3>Иней</h3><p>Stable и Beta</p></article>
+<article class="palette-card" style="--sample-base:#15171A;--sample-surface:#202327;--sample-accent:#E0EBF5"><div class="palette-colors" aria-hidden="true"><i></i><i></i><i></i></div><h3>Графит</h3><p>Stable и Beta</p></article>
+<article class="palette-card" style="--sample-base:#111315;--sample-surface:#1C1E21;--sample-accent:#EAC78A"><div class="palette-colors" aria-hidden="true"><i></i><i></i><i></i></div><h3>Обсидиан</h3><p>Новое в Beta</p></article>
+<article class="palette-card" style="--sample-base:#111824;--sample-surface:#1C2736;--sample-accent:#ABC9FF"><div class="palette-colors" aria-hidden="true"><i></i><i></i><i></i></div><h3>Лунный камень</h3><p>Новое в Beta</p></article>
+<article class="palette-card" style="--sample-base:#1C131C;--sample-surface:#2B202D;--sample-accent:#F4B3D4"><div class="palette-colors" aria-hidden="true"><i></i><i></i><i></i></div><h3>Сакура</h3><p>Новое в Beta</p></article>
+<article class="palette-card" style="--sample-base:#101A17;--sample-surface:#1B2B25;--sample-accent:#BBDE9D"><div class="palette-colors" aria-hidden="true"><i></i><i></i><i></i></div><h3>Хвойный лес</h3><p>Новое в Beta</p></article>
+</div>
+      <h3 class="theme-subtitle">Три стиля интерфейса</h3>
+      <div class="feature-grid"><article><h3>Мягкий</h3><p>Крупные скругления и свободные отступы.</p></article><article><h3>Строгий</h3><p>Небольшие скругления и чёткие границы.</p></article><article><h3>Компактный</h3><p>Более плотные карточки и элементы управления.</p></article></div>
+      <h3 class="theme-subtitle">Новые палитры в HUD</h3>
+      <p class="network-copy">Скриншоты демонстрационного HUD из Beta 1.1.14.</p>
+      <div class="theme-gallery"><figure class="reference-shot"><img width="405" height="406" src="assets/theme-obsidian-1114-ru.png" loading="lazy" alt="Демонстрационный HUD ARX в теме Обсидиан"><figcaption>Обсидиан · 1.1.14 Beta</figcaption></figure>
+<figure class="reference-shot"><img width="405" height="406" src="assets/theme-moonstone-1114-ru.png" loading="lazy" alt="Демонстрационный HUD ARX в теме Лунный камень"><figcaption>Лунный камень · 1.1.14 Beta</figcaption></figure>
+<figure class="reference-shot"><img width="405" height="406" src="assets/theme-sakura-1114-ru.png" loading="lazy" alt="Демонстрационный HUD ARX в теме Сакура"><figcaption>Сакура · 1.1.14 Beta</figcaption></figure>
+<figure class="reference-shot"><img width="405" height="406" src="assets/theme-evergreen-1114-ru.png" loading="lazy" alt="Демонстрационный HUD ARX в теме Хвойный лес"><figcaption>Хвойный лес · 1.1.14 Beta</figcaption></figure>
+</div>
+      <dl class="detail-list"><div><dt>Русский и английский</dt><dd>Выберите язык в настройках, сохраните изменения и перезапустите ARX.</dd></div><div><dt>Управление закреплённым HUD</dt><dd>Удерживайте Alt для управления и перемещения HUD. Отпустите Alt, чтобы снова передавать щелчки игре.</dd></div></dl>
     </section>
-    <section class="wrap split reference" aria-labelledby="rift-title">
+<section class="wrap split reference" aria-labelledby="rift-title">
       <figure class="reference-shot">
-        <img src="assets/hud-rift-1113-ru.png" width="365" height="193" loading="lazy" alt="HUD пространственного разлома с примером отсчёта и времени открытия">
-        <figcaption>Пример отсчёта по расписанию · 1.1.13 Beta</figcaption>
+        <img width="365" height="193" src="assets/hud-rift-1114-ru.png" loading="lazy" alt="HUD пространственного разлома с примером отсчёта и времени открытия">
+        <figcaption>Пример отсчёта по расписанию · 1.1.14 Beta</figcaption>
       </figure>
       <div>
         <p class="eyebrow"><span class="dot"></span> СОБЫТИЯ</p>
@@ -141,8 +153,8 @@
     </section>
     <section class="wrap split reference" aria-labelledby="network-title">
       <figure class="reference-shot">
-        <img src="assets/network-connection-1113-ru.png" width="1340" height="900" loading="lazy" alt="Вкладка подключения в ARX 1.1.13 Beta">
-        <figcaption>Подключение · 1.1.13 Beta</figcaption>
+        <img width="1340" height="900" src="assets/network-connection-1114-ru.png" loading="lazy" alt="Вкладка подключения в ARX 1.1.14 Beta">
+        <figcaption>Подключение · 1.1.14 Beta</figcaption>
       </figure>
       <div>
         <h2 id="network-title">SOCKS5 внутри ARX Beta</h2>
@@ -174,6 +186,11 @@
     <section class="wrap changelog" id="changelog" aria-labelledby="changelog-title">
       <p class="eyebrow"><span class="dot"></span> ИСТОРИЯ ВЕРСИЙ</p>
       <h2 id="changelog-title">Что нового</h2>
+      <article class="release" id="release-1-1-14">
+        <header class="release-header"><div><p class="feature-index">ARX 1.1.14 BETA</p><h3>Темы, добыча и статистика по боссам</h3></div><time datetime="2026-11-29">29 ноября 2026</time></header>
+        <p>Четыре новые палитры — Обсидиан, Лунный камень, Сакура и Хвойный лес — и стили Мягкий, Строгий и Компактный с предпросмотром и сохранением. Журнал добычи объединяет предметы, показывает количество, темп и оценку стоимости; связан с рецептами и калькулятором. Неизвестная цена отличается от нулевой, поддержаны дробные цены. Альтгард сверён по семи телепортам: исправлены масштаб и смещение меток, карта, маршруты и выбор точки используют единое преобразование. Новые измерения учитывают урон только по подтверждённым боссам; манекены доступны в отдельном тренировочном замере. Старые отчёты и прогресс сохраняются.</p><p>Учёт добычи ручной: собранное количество не учитывает расход ресурсов. Проверяйте остатки самостоятельно. Оценка добычи отделена от дохода от сделок.</p>
+        <a class="release-link" href="https://github.com/Kadjiru/ATX/releases/tag/v1.1.14-beta">Релиз на GitHub</a>
+      </article>
       <article class="release" id="release-1-1-13">
         <header class="release-header">
           <div><p class="feature-index">ARX 1.1.13 BETA</p><h3>Лечение и поддержка группы</h3></div>
@@ -326,8 +343,8 @@
         </header>
         <p>При первом запуске мастер проверяет Npcap, сетевые адаптеры и обнаружение игры. Его можно снова открыть в настройках подключения Aion 2. Диагностика объясняет статус, позволяет скопировать сводку и просмотреть JSON.</p>
         <figure class="reference-shot release-preview">
-          <img src="assets/connection-1113-ru.png" width="620" height="620" loading="lazy" alt="Мастер подключения к Aion 2 с открытым предпросмотром диагностики">
-          <figcaption>Диагностика подключения в 1.1.13 Beta</figcaption>
+          <img width="620" height="620" src="assets/connection-1114-ru.png" loading="lazy" alt="Мастер подключения к Aion 2 с открытым предпросмотром диагностики">
+          <figcaption>Диагностика подключения в 1.1.14 Beta</figcaption>
         </figure>
         <a class="release-link" href="https://github.com/Kadjiru/ATX/releases/tag/v1.1.1-beta">Релиз на GitHub <span aria-hidden="true">↗</span></a>
       </article>
@@ -458,12 +475,12 @@
         <article>
           <div>
             <h3>Beta</h3>
-            <p><span data-release-version="beta">ARX 1.1.13 Beta</span> для Windows x64</p>
-            <p>Новый разбор наблюдаемого лечения по участникам и навыкам, анонимный экспорт поддержки и инструменты подключения. Возможны ошибки.</p>
+            <p><span data-release-version="beta">ARX 1.1.14 Beta</span> для Windows x64</p>
+            <p>Девять палитр, три стиля интерфейса, связанный журнал добычи и крафт, уточнённая карта Альтгарда и статистика по боссам. Возможны ошибки.</p>
           </div>
           <div class="download-actions">
-            <a class="button secondary" href="https://github.com/Kadjiru/ATX/releases/download/v1.1.13-beta/ARX-Beta-Setup-1.1.13-beta.exe" data-channel="beta" data-download="installer">Установщик EXE <span aria-hidden="true">↓</span></a>
-            <a class="button secondary" href="https://github.com/Kadjiru/ATX/releases/download/v1.1.13-beta/ARX-1.1.13-beta-win-x64.zip" data-channel="beta" data-download="portable">Портативный ZIP <span aria-hidden="true">↓</span></a>
+            <a class="button secondary" href="https://github.com/Kadjiru/ATX/releases/download/v1.1.14-beta/ARX-Beta-Setup-1.1.14-beta.exe" data-channel="beta" data-download="installer">Установщик EXE <span aria-hidden="true">↓</span></a>
+            <a class="button secondary" href="https://github.com/Kadjiru/ATX/releases/download/v1.1.14-beta/ARX-1.1.14-beta-win-x64.zip" data-channel="beta" data-download="portable">Портативный ZIP <span aria-hidden="true">↓</span></a>
           </div>
         </article>
         <article id="steam">
