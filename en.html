@@ -3,25 +3,25 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b1315">
-  <meta name="description" content="ARX is a Windows companion for Aion 2 Global with a DPS overlay, combat reports, expedition tracking, an atlas, boss timers, character builds, and nine palettes with three interface styles in Beta.">
+  <meta name="theme-color" content="#111315">
+  <meta name="description" content="ARX is a Windows companion for Aion 2 Global with a DPS overlay, combat reports, expedition tracking, an atlas, boss timers, character builds, and the Citadel theme. Stable 1.2.1 and Beta 1.1.18.">
   <title>ARX — Aion 2 Global Companion</title>
-  <link rel="icon" href="assets/arx.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/arx.svg?v=2" type="image/svg+xml">
   <link rel="alternate" hreflang="ru" href="./">
-  <link rel="stylesheet" href="style.css?v=7">
+  <link rel="stylesheet" href="style.css?v=8">
   <script src="downloads.js?v=5" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header" id="top">
     <div class="wrap header-inner">
-      <a class="brand" href="#top" aria-label="ARX home"><img src="assets/arx.svg" width="34" height="34" alt=""> ARX</a>
+      <a class="brand" href="#top" aria-label="ARX home"><img src="assets/arx.svg?v=2" width="34" height="34" alt=""> ARX</a>
       <nav aria-label="Site navigation">
         <a href="#features">Features</a>
         <a href="#themes">Themes</a>
         <a href="#changelog">What’s new</a>
         <a href="#setup">Setup</a>
-        <a class="nav-action" href="#links">Download &amp; guide <span aria-hidden="true">↘</span></a>
+        <a class="nav-action" href="#links">Download &amp; guide</a>
         <span class="language-switch" role="group" aria-label="Site language">
           <a href="./" hreflang="ru" lang="ru" aria-label="Русский">RU</a>
           <span aria-current="page">EN</span>
@@ -35,18 +35,19 @@
         <div>
           <p class="eyebrow"><span class="dot"></span> AION 2 GLOBAL <span class="slash">/</span> EU · NA</p>
           <h1 id="hero-title">ARX<span>.</span></h1>
+          <p class="citadel-label">CITADEL / THE NEW ARX LOOK</p>
           <p class="hero-subtitle">Aion 2 Global companion</p>
           <p class="hero-text">Track your DPS in combat, review boss attempts, and plan routes across Atreia.</p>
           <p class="download-count">ARX downloads on GitHub: <output id="download-count" data-unavailable="temporarily unavailable">checking…</output></p>
           <div class="actions">
-            <a class="button primary" href="https://github.com/Kadjiru/ATX/releases/download/v1.0.14/ARX-Setup-1.0.14.exe" data-channel="stable" data-download="installer">Download ARX <span aria-hidden="true">↓</span></a>
-            <a class="button secondary" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3837440685">Steam guide <span aria-hidden="true">↗</span></a>
+            <a class="button primary" href="https://github.com/Kadjiru/ATX/releases/download/v1.2.1/ARX-Setup-1.2.1.exe" data-channel="stable" data-download="installer">Download ARX</a>
+            <a class="button secondary" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3837440685">Steam guide</a>
           </div>
-          <p class="platform"><strong data-release-version="stable">ARX 1.0.14 Stable</strong> <span></span> WINDOWS x64 <span></span> GPL-3.0</p>
+          <p class="platform"><strong data-release-version="stable">ARX 1.2.1 Stable</strong> <span></span> WINDOWS x64 <span></span> GPL-3.0</p>
         </div>
         <figure class="hero-shot">
-          <img width="1340" height="900" src="assets/analysis-1114-en.png" alt="ARX combat report with a damage timeline and party statistics">
-          <figcaption><span class="dot"></span> Combat report <span class="caption-note">Demo encounter · 1.1.14 Beta</span></figcaption>
+          <img width="1340" height="900" src="assets/analysis-121-en.png" alt="ARX combat report with a damage timeline and party statistics">
+          <figcaption><span class="dot"></span> Combat report <span class="caption-note">Demo encounter · 1.2.1 Stable</span></figcaption>
         </figure>
       </div>
     </section>
@@ -57,7 +58,7 @@
         <article>
           <p class="feature-index">01 / MONITOR</p>
           <h3>DPS and combat overlay</h3>
-          <p>View personal and party DPS, total damage, and each player’s contribution. In Beta 1.1.14, new monitor, HUD, and report measurements count confirmed bosses only. Normal enemies are excluded; training dummies use a separate practice measurement. Show your own stats or the entire party in the in-game overlay, and adjust its density and opacity.</p>
+          <p>View personal and party DPS, total damage, and each player’s contribution. In current Stable and Beta, new monitor, HUD, and report measurements count confirmed bosses only. Normal enemies are excluded; training dummies use a separate practice measurement. Show your own stats or the entire party in the in-game overlay, and adjust its density and opacity.</p>
         </article>
         <article>
           <p class="feature-index">02 / REPORTS</p>
@@ -86,22 +87,22 @@
           <p class="eyebrow"><span class="dot"></span> WORLD &amp; SESSION</p>
           <h2 id="world-title">Explore Atreia</h2>
           <dl class="detail-list">
-            <div><dt>Atlas and minimap</dt><dd>Stable 1.0.14 includes detailed offline maps of Altgard, Verteron, and the Lower Abyss, with a separate road layer. Search in English or Russian, mark discoveries, and save routes per zone and layer. Routes also appear on the in-game minimap. Other zones still use approximate terrain. Beta 1.1.14 recalibrates Altgard’s scale and marker offsets against seven in-game teleports. The map and markers share one coordinate transform; progress is preserved.</dd></div>
+            <div><dt>Atlas and minimap</dt><dd>Stable 1.2.1 includes detailed offline maps of Altgard, Verteron, and the Lower Abyss, with a separate road layer. Search in English or Russian, mark discoveries, and save routes per zone and layer. Routes also appear on the in-game minimap. Other zones still use approximate terrain. Current Stable and Beta recalibrate Altgard’s scale and marker offsets against seven in-game teleports. The map and markers share one coordinate transform; progress is preserved.</dd></div>
             <div><dt>World bosses</dt><dd>Show a selected boss’s timer in a separate overlay. Enable an audio alert when ARX receives the timing from the game.</dd></div>
             <div><dt>Progress and tasks</dt><dd>Track daily and weekly progress, keep a task list, and log Kinah. Confirmed wins count toward linked expedition goals.</dd></div>
           </dl>
         </div>
         <figure class="map-shots">
-          <img width="1340" height="900" class="atlas" src="assets/atlas-1114-en.png" loading="lazy" alt="The ARX atlas with teleport markers in Altgard">
-          <img width="388" height="500" class="minimap" src="assets/hud-atlas-1114-en.png" loading="lazy" alt="The minimap overlay with a selected marker in Altgard">
-          <figcaption>Atlas and minimap overlay · 1.1.14 Beta</figcaption>
+          <img width="1340" height="900" class="atlas" src="assets/atlas-121-en.png" loading="lazy" alt="The ARX atlas with teleport markers in Altgard">
+          <img width="388" height="500" class="minimap" src="assets/hud-atlas-121-en.png" loading="lazy" alt="The minimap overlay with a selected marker in Altgard">
+          <figcaption>Atlas and minimap overlay · 1.2.1 Stable</figcaption>
         </figure>
       </div>
     </section>
     <section class="wrap split reference" aria-labelledby="reference-title">
       <figure class="reference-shot">
-        <img width="1340" height="900" src="assets/pets-1114-en.png" loading="lazy" alt="ARX pet card with habitats, ownership bonuses, and upgrade costs">
-        <figcaption>Pet cards and soul goals · 1.1.14 Beta</figcaption>
+        <img width="1340" height="900" src="assets/pets-121-en.png" loading="lazy" alt="ARX pet card with habitats, ownership bonuses, and upgrade costs">
+        <figcaption>Pet cards and soul goals · 1.2.1 Stable</figcaption>
       </figure>
       <div>
         <p class="eyebrow"><span class="dot"></span> REFERENCE</p>
@@ -114,35 +115,18 @@
       </div>
     </section>
     <section class="wrap reference themes" id="themes" aria-labelledby="appearance-title">
-      <div class="split">
-        <figure class="reference-shot"><img width="1340" height="900" src="assets/settings-1114-en.png" loading="lazy" alt="ARX appearance settings"><figcaption>Appearance, language, and HUD · 1.1.14 Beta</figcaption></figure>
-        <div><p class="eyebrow">APPEARANCE / BETA 1.1.14</p><h2 id="appearance-title">Nine palettes. Three styles.</h2><p class="network-copy">Beta 1.1.14 lets you choose separate palettes for the app and all HUD windows. Four new palettes join the original five.</p><dl class="detail-list"><div><dt>How to customize</dt><dd>Open Settings → Appearance and choose App theme, HUD theme, and Interface style. Preview your combination before applying it.</dd></div><div><dt>Separate app and HUD palettes</dt><dd>Choose different palettes or set the HUD to “Match app”. Interface style applies to both the app and HUDs. Click “Apply themes” to update open windows and save your choices.</dd></div><div><dt>Stable and Beta</dt><dd>Stable 1.0.14 includes five palettes: Atreia, Abyss, Ember, Frost, and Graphite. Four additional palettes and the style selector are available in Beta 1.1.14.</dd></div></dl></div>
-      </div>
-      <div class="palette-grid"><article class="palette-card" style="--sample-base:#0C1518;--sample-surface:#142327;--sample-accent:#85EACA"><div class="palette-colors" aria-hidden="true"><i></i><i></i><i></i></div><h3>Atreia</h3><p>Stable and Beta</p></article>
-<article class="palette-card" style="--sample-base:#141225;--sample-surface:#211D35;--sample-accent:#C3ACFF"><div class="palette-colors" aria-hidden="true"><i></i><i></i><i></i></div><h3>Abyss</h3><p>Stable and Beta</p></article>
-<article class="palette-card" style="--sample-base:#1C120E;--sample-surface:#2A1B16;--sample-accent:#FFAD83"><div class="palette-colors" aria-hidden="true"><i></i><i></i><i></i></div><h3>Ember</h3><p>Stable and Beta</p></article>
-<article class="palette-card" style="--sample-base:#0D1826;--sample-surface:#152637;--sample-accent:#9CDDFF"><div class="palette-colors" aria-hidden="true"><i></i><i></i><i></i></div><h3>Frost</h3><p>Stable and Beta</p></article>
-<article class="palette-card" style="--sample-base:#15171A;--sample-surface:#202327;--sample-accent:#E0EBF5"><div class="palette-colors" aria-hidden="true"><i></i><i></i><i></i></div><h3>Graphite</h3><p>Stable and Beta</p></article>
-<article class="palette-card" style="--sample-base:#111315;--sample-surface:#1C1E21;--sample-accent:#EAC78A"><div class="palette-colors" aria-hidden="true"><i></i><i></i><i></i></div><h3>Obsidian</h3><p>New in Beta</p></article>
-<article class="palette-card" style="--sample-base:#111824;--sample-surface:#1C2736;--sample-accent:#ABC9FF"><div class="palette-colors" aria-hidden="true"><i></i><i></i><i></i></div><h3>Moonstone</h3><p>New in Beta</p></article>
-<article class="palette-card" style="--sample-base:#1C131C;--sample-surface:#2B202D;--sample-accent:#F4B3D4"><div class="palette-colors" aria-hidden="true"><i></i><i></i><i></i></div><h3>Sakura</h3><p>New in Beta</p></article>
-<article class="palette-card" style="--sample-base:#101A17;--sample-surface:#1B2B25;--sample-accent:#BBDE9D"><div class="palette-colors" aria-hidden="true"><i></i><i></i><i></i></div><h3>Evergreen</h3><p>New in Beta</p></article>
+      <p class="eyebrow">CITADEL / STABLE 1.2.1 · BETA 1.1.18</p><h2 id="appearance-title">Citadel. The new face of ARX.</h2><p class="section-intro">The site now follows the app’s Obsidian palette: dark metal, warm gold accents, and precise panels. Stable 1.2.1 and Beta 1.1.18 apply Citadel once; later choices are preserved.</p>
+      <div class="split theme-setup"><figure class="reference-shot"><img width="1340" height="900" src="assets/settings-121-en.png" loading="lazy" alt="ARX theme gallery and settings"><figcaption>Appearance gallery · 1.2.1 Stable</figcaption></figure><div><h3>Choose your theme</h3><p class="network-copy">Settings → Appearance → choose a theme in the gallery → Apply themes. Complete themes change backgrounds, panel surfaces, navigation, and all six HUDs. App and HUD palettes and interface style remain independently configurable.</p><h3 class="theme-subtitle">Ten palettes and three styles</h3><p class="network-copy">Atreia, Abyss, Ember, Frost, Graphite, Obsidian, Moonstone, Sakura, Evergreen, and Light Parchment are available in current Stable and Beta. The HUD palette can match the app or be set independently. Soft, Precise, and Compact styles change rounding and density.</p><p class="network-copy">HUD transparency affects only the background while keeping text readable. Ctrl+Alt+L toggles locking; hold Alt to interact with a locked HUD.</p></div></div>
+      <h3 class="theme-subtitle">Four complete interface themes</h3><div class="composition-gallery"><figure class="reference-shot"><img width="1340" height="900" src="assets/composition-citadel-121-en.png" loading="lazy" alt="ARX · Citadel"><figcaption><strong>Citadel</strong><span>Obsidian · Precise · default</span></figcaption></figure>
+<figure class="reference-shot"><img width="1340" height="900" src="assets/composition-astral-121-en.png" loading="lazy" alt="ARX · Astral Observatory"><figcaption><strong>Astral Observatory</strong><span>Orbital lines and softly lit panels</span></figcaption></figure>
+<figure class="reference-shot"><img width="1340" height="900" src="assets/composition-cartographer-121-en.png" loading="lazy" alt="ARX · Cartographer’s Journal"><figcaption><strong>Cartographer’s Journal</strong><span>Light parchment, ink, and a coordinate grid</span></figcaption></figure>
+<figure class="reference-shot"><img width="1340" height="900" src="assets/composition-classic-121-en.png" loading="lazy" alt="ARX · Classic ARX"><figcaption><strong>Classic ARX</strong><span>Solid panels and familiar navigation</span></figcaption></figure>
 </div>
-      <h3 class="theme-subtitle">Three interface styles</h3>
-      <div class="feature-grid"><article><h3>Soft</h3><p>Generous rounding and spacious padding.</p></article><article><h3>Precise</h3><p>Subtle rounding and clearly defined edges.</p></article><article><h3>Compact</h3><p>Denser cards and controls.</p></article></div>
-      <h3 class="theme-subtitle">New palettes on the HUD</h3>
-      <p class="network-copy">Demo HUD screenshots from Beta 1.1.14.</p>
-      <div class="theme-gallery"><figure class="reference-shot"><img width="405" height="406" src="assets/theme-obsidian-1114-en.png" loading="lazy" alt="ARX demo HUD in the Obsidian theme"><figcaption>Obsidian · 1.1.14 Beta</figcaption></figure>
-<figure class="reference-shot"><img width="405" height="406" src="assets/theme-moonstone-1114-en.png" loading="lazy" alt="ARX demo HUD in the Moonstone theme"><figcaption>Moonstone · 1.1.14 Beta</figcaption></figure>
-<figure class="reference-shot"><img width="405" height="406" src="assets/theme-sakura-1114-en.png" loading="lazy" alt="ARX demo HUD in the Sakura theme"><figcaption>Sakura · 1.1.14 Beta</figcaption></figure>
-<figure class="reference-shot"><img width="405" height="406" src="assets/theme-evergreen-1114-en.png" loading="lazy" alt="ARX demo HUD in the Evergreen theme"><figcaption>Evergreen · 1.1.14 Beta</figcaption></figure>
-</div>
-      <dl class="detail-list"><div><dt>Russian and English</dt><dd>Choose a language in Settings, save, and restart ARX.</dd></div><div><dt>Interact with a locked HUD</dt><dd>Hold Alt to use or move the HUD. Release Alt to restore click-through.</dd></div></dl>
     </section>
 <section class="wrap split reference" aria-labelledby="rift-title">
       <figure class="reference-shot">
-        <img width="365" height="193" src="assets/hud-rift-1114-en.png" loading="lazy" alt="Dimensional Rift HUD showing a sample countdown and opening time">
-        <figcaption>Sample scheduled countdown · 1.1.14 Beta</figcaption>
+        <img width="405" height="282" src="assets/hud-rift-121-en.png" loading="lazy" alt="Dimensional Rift HUD showing a sample countdown and opening time">
+        <figcaption>Sample scheduled countdown · 1.2.1 Stable</figcaption>
       </figure>
       <div>
         <p class="eyebrow"><span class="dot"></span> EVENTS</p>
@@ -152,8 +136,8 @@
     </section>
     <section class="wrap split reference" aria-labelledby="network-title">
       <figure class="reference-shot">
-        <img width="1340" height="900" src="assets/network-connection-1114-en.png" loading="lazy" alt="ARX 1.1.14 Beta Connection tab">
-        <figcaption>Connection · 1.1.14 Beta</figcaption>
+        <img width="1340" height="900" src="assets/network-connection-1118-en.png" loading="lazy" alt="ARX 1.1.18 Beta Connection tab">
+        <figcaption>Connection · 1.1.18 Beta</figcaption>
       </figure>
       <div>
         <h2 id="network-title">SOCKS5 inside ARX Beta</h2>
@@ -168,6 +152,8 @@
         <p class="hero-text">ARX asks for consent before connecting. Windows requests administrator access separately for the network component. VPN Gate logs connections, including the source IP. Extract the portable archive in full, including Components/Socks.</p>
       </div>
     </section>
+    <section class="wrap split reference" aria-labelledby="craft-title"><figure class="reference-shot"><img width="1340" height="900" src="assets/craft-1118-en.png" loading="lazy" alt="ARX Beta · From recipe to gathering route"><figcaption>From recipe to gathering route · 1.1.18 Beta</figcaption></figure><div><p class="eyebrow">BETA 1.1.18</p><h2 id="craft-title">From recipe to gathering route</h2><p class="network-copy">In Beta 1.1.18, set the requested quantity and inventory in the crafting calculator, choose a zone, and preview. ARX builds a route to your personal locations for missing materials and lists materials without suitable points. Save it to Atlas; the minimap shares the same route. If a route already exists, the button explicitly offers to replace it.</p><p class="network-copy">Define locations first through Gathering locations. Previewing leaves saved routes intact. Up to 64 stops are ordered by proximity without obstacle pathfinding or yield predictions. Inventory is not deducted automatically.</p></div></section>
+    <section class="wrap split reference" aria-labelledby="events-title"><figure class="reference-shot"><img width="1340" height="900" src="assets/events-1118-en.png" loading="lazy" alt="ARX Beta · Boss artwork and reminders"><figcaption>Boss artwork and reminders · 1.1.18 Beta</figcaption></figure><div><p class="eyebrow">BETA 1.1.18</p><h2 id="events-title">Boss artwork and reminders</h2><p class="network-copy">Beta adds With artwork and Selected artwork filters in Events and the Boss HUD. Star favourites and set reminders at spawn, five or ten minutes before. Preview the original three-note ARX chime in Events.</p><p class="network-copy">Reminders wait for server timing: open the in-game Map → Exploration → Field Monsters. No universal respawn interval is invented. Artwork drops are not guaranteed or automatically marked as obtained.</p></div></section>
     <section class="setup" id="setup" aria-labelledby="setup-title">
       <div class="wrap">
         <p class="eyebrow"><span class="dot"></span> FIRST LAUNCH</p>
@@ -185,6 +171,13 @@
     <section class="wrap changelog" id="changelog" aria-labelledby="changelog-title">
       <p class="eyebrow"><span class="dot"></span> RELEASE HISTORY</p>
       <h2 id="changelog-title">What’s new</h2>
+      <article class="release" id="release-1-1-18"><header class="release-header"><div><p class="feature-index">ARX 1.1.18 BETA</p><h3>Citadel and material routes</h3></div><time datetime="2026-11-29">November 29, 2026</time></header><p>Citadel is now the default. The crafting calculator previews a route to personal locations for missing materials using the requested quantity, inventory, and selected zone. Previewing leaves saved routes intact; a separate replacement button makes overwriting explicit. Input changes invalidate old previews. Up to 64 stops are ordered by proximity, without obstacle pathfinding or yield predictions.</p><a class="release-link" href="https://github.com/Kadjiru/ATX/releases/tag/v1.1.18-beta">View release on GitHub</a></article>
+      <article class="release" id="release-1-2-1"><header class="release-header"><div><p class="feature-index">ARX 1.2.1 STABLE</p><h3>Citadel by default</h3></div><time datetime="2026-11-29">November 29, 2026</time></header><p>Citadel, with the Obsidian palette and precise panels, is the new default. The update switches appearance once; later theme, palette, and style choices survive restarts and current-channel switches. History, progress, personal markers, and other-channel data are retained.</p><a class="release-link" href="https://github.com/Kadjiru/ATX/releases/tag/v1.2.1">View release on GitHub</a></article>
+      <article class="release" id="release-1-1-17"><header class="release-header"><div><p class="feature-index">ARX 1.1.17 BETA</p><h3>Boss artwork and reminders</h3></div><time datetime="2026-11-29">November 29, 2026</time></header><p>Events and the Boss HUD add With artwork and Selected artwork filters. Star artwork and set reminders at spawn, five or ten minutes before. Reminders wait for server timing received from the game; repeated checks do not duplicate alerts. Includes an original three-note ARX chime with a preview. Artwork drops are not guaranteed or automatically marked as obtained.</p><a class="release-link" href="https://github.com/Kadjiru/ATX/releases/tag/v1.1.17-beta">View release on GitHub</a></article>
+      <article class="release" id="release-1-1-16"><header class="release-header"><div><p class="feature-index">ARX 1.1.16 BETA</p><h3>Saved appearance and HUD controls</h3></div><time datetime="2026-11-29">November 29, 2026</time></header><p>Cartographer’s Journal was applied once by default; the current 1.1.18 replaces it with Citadel. Subsequent user choices are retained. Minimal combat HUD keeps lock, density, and refresh controls. Ctrl+Alt+L toggles locking; hold Alt to interact temporarily.</p><a class="release-link" href="https://github.com/Kadjiru/ATX/releases/tag/v1.1.16-beta">View release on GitHub</a></article>
+      <article class="release" id="release-1-2-0"><header class="release-header"><div><p class="feature-index">ARX 1.2.0 STABLE</p><h3>Complete themes in Stable</h3></div><time datetime="2026-11-29">November 29, 2026</time></header><p>Stable receives Astral Observatory, Citadel, and Cartographer’s Journal, gallery previews, ten palettes, and three styles. App and HUD palettes are independent. Transparency affects backgrounds while keeping text readable. Includes Altgard alignment and confirmed-boss statistics fixes. This release’s initial default is superseded by Citadel in 1.2.1.</p><a class="release-link" href="https://github.com/Kadjiru/ATX/releases/tag/v1.2.0">View release on GitHub</a></article>
+      <article class="release" id="release-1-1-15"><header class="release-header"><div><p class="feature-index">ARX 1.1.15 BETA</p><h3>Themes and personal material locations</h3></div><time datetime="2026-11-29">November 29, 2026</time></header><p>Complete themes change backgrounds, panels, navigation, and all six HUDs. Adds a light palette and independent colour and density settings. In Beta, link a material to a gathering point or personal note and filter its locations in Atlas and minimap. Users define links by ID; matching names are not treated as verified sources.</p><a class="release-link" href="https://github.com/Kadjiru/ATX/releases/tag/v1.1.15-beta">View release on GitHub</a></article>
+      <article class="release" id="release-1-0-15"><header class="release-header"><div><p class="feature-index">ARX 1.0.15 STABLE</p><h3>Map alignment and boss damage</h3></div><time datetime="2026-11-29">November 29, 2026</time></header><p>Altgard is recalibrated against seven teleports. Atlas, minimap, routes, and point selection share one transform. New statistics count catalog-confirmed bosses and the measured party; normal enemies and unconfirmed targets are excluded. Other regions retain approximate alignment. Existing reports are not recalculated.</p><a class="release-link" href="https://github.com/Kadjiru/ATX/releases/tag/v1.0.15">View release on GitHub</a></article>
       <article class="release" id="release-1-1-14">
         <header class="release-header"><div><p class="feature-index">ARX 1.1.14 BETA</p><h3>Themes, loot, and boss combat statistics</h3></div><time datetime="2026-11-29">November 29, 2026</time></header>
         <p>Four new palettes—Obsidian, Moonstone, Sakura, and Evergreen—and Soft, Precise, and Compact styles, with previews and saved choices. The loot log merges items and shows quantity, collection rate, and estimated value, with links to recipes and the calculator. Unknown prices are distinct from zero; fractional prices are supported. Altgard is recalibrated against seven teleports, correcting scale and marker offsets. The map, routes, and point selection share one coordinate transform. New measurements count damage to confirmed bosses only; training dummies use a separate practice measurement. Existing reports and progress are preserved.</p><p>Loot entry is manual: collected quantities do not account for resource spending. Check remaining stock yourself. Estimated loot value is separate from trade income.</p>
@@ -296,8 +289,8 @@
         </header>
         <p>When GitHub API requests fail or hit a rate limit, ARX checks a fallback catalog for updates. ARX verifies the installer with SHA-256. The update settings show the Stable and Beta release history offline.</p>
         <p>If an older version cannot check for updates, download the installer for your channel below and run it over your current installation.</p>
-        <a class="release-link" href="https://github.com/Kadjiru/ATX/releases/tag/v1.0.11">View release on GitHub (Stable) <span aria-hidden="true">↗</span></a>
-        <a class="release-link" href="https://github.com/Kadjiru/ATX/releases/tag/v1.1.4-beta">View release on GitHub (Beta) <span aria-hidden="true">↗</span></a>
+        <a class="release-link" href="https://github.com/Kadjiru/ATX/releases/tag/v1.0.11">View release on GitHub (Stable)</a>
+        <a class="release-link" href="https://github.com/Kadjiru/ATX/releases/tag/v1.1.4-beta">View release on GitHub (Beta)</a>
       </article>
       <article class="release" id="release-1-1-3">
         <header class="release-header">
@@ -308,7 +301,7 @@
           <time datetime="2026-11-15">November 15, 2026</time>
         </header>
         <p>Filter and compare combat reports by target, time, and character. Reports show observed healing by player and skill and the last recorded boss health. This update adds quick timers, Windows voice reminders, refreshed HUD styling, and notes, recipes, and shopping lists for saved builds. The HUD shows total damage (DMG) before DPS.</p>
-        <a class="release-link" href="https://github.com/Kadjiru/ATX/releases/tag/v1.1.3-beta">View release on GitHub <span aria-hidden="true">↗</span></a>
+        <a class="release-link" href="https://github.com/Kadjiru/ATX/releases/tag/v1.1.3-beta">View release on GitHub</a>
       </article>
       <article class="release" id="release-1-0-10">
         <header class="release-header">
@@ -319,7 +312,7 @@
           <time datetime="2026-11-15">November 15, 2026</time>
         </header>
         <p>The combat HUD ranks your party by total damage in all three modes and marks your character with “YOU”. Total damage (DMG) appears before DPS.</p>
-        <a class="release-link" href="https://github.com/Kadjiru/ATX/releases/tag/v1.0.10">View release on GitHub <span aria-hidden="true">↗</span></a>
+        <a class="release-link" href="https://github.com/Kadjiru/ATX/releases/tag/v1.0.10">View release on GitHub</a>
       </article>
       <article class="release" id="release-1-1-2">
         <header class="release-header">
@@ -330,7 +323,7 @@
           <time datetime="2026-11-14">November 14, 2026</time>
         </header>
         <p>The combat HUD ranks party members by total damage and marks your character with “YOU”. This release adds two HUD layouts, a system tray menu, and event reminders. Reports add fight comparisons, practice measurements, personal records, and anonymized exports. The session has a loot log, and the pet catalog lets you plan how many souls to save.</p>
-        <a class="release-link" href="https://github.com/Kadjiru/ATX/releases/tag/v1.1.2-beta">View release on GitHub <span aria-hidden="true">↗</span></a>
+        <a class="release-link" href="https://github.com/Kadjiru/ATX/releases/tag/v1.1.2-beta">View release on GitHub</a>
       </article>
       <article class="release" id="release-1-1-1">
         <header class="release-header">
@@ -342,10 +335,10 @@
         </header>
         <p>The first-run wizard checks Npcap, network adapters, and game detection. Reopen it in the Aion 2 connection settings. Diagnostics explain the current status and let you copy a summary or preview the JSON.</p>
         <figure class="reference-shot release-preview">
-          <img width="620" height="620" src="assets/connection-1114-en.png" loading="lazy" alt="Aion 2 connection wizard with the diagnostics preview open">
-          <figcaption>Connection diagnostics in 1.1.14 Beta</figcaption>
+          <img width="1340" height="900" src="assets/connection-121-en.png" loading="lazy" alt="Aion 2 connection wizard with the diagnostics preview open">
+          <figcaption>Connection diagnostics in 1.2.1 Stable</figcaption>
         </figure>
-        <a class="release-link" href="https://github.com/Kadjiru/ATX/releases/tag/v1.1.1-beta">View release on GitHub <span aria-hidden="true">↗</span></a>
+        <a class="release-link" href="https://github.com/Kadjiru/ATX/releases/tag/v1.1.1-beta">View release on GitHub</a>
       </article>
       <article class="release" id="release-1-1-0">
         <header class="release-header">
@@ -356,7 +349,7 @@
           <time datetime="2026-11-11">November 11, 2026</time>
         </header>
         <p>The new overlay in Events shows a countdown and local time for the next scheduled opening. Edit the schedule in Events.</p>
-        <a class="release-link" href="https://github.com/Kadjiru/ATX/releases/tag/v1.1.0-beta">View release on GitHub <span aria-hidden="true">↗</span></a>
+        <a class="release-link" href="https://github.com/Kadjiru/ATX/releases/tag/v1.1.0-beta">View release on GitHub</a>
       </article>
       <article class="release" id="release-1-0-9">
         <header class="release-header">
@@ -367,7 +360,7 @@
           <time datetime="2026-11-11">November 11, 2026</time>
         </header>
         <p>The first Stable release is based on 1.0.8 beta. Choose Stable or Beta in the update settings and install the build from that channel.</p>
-        <a class="release-link" href="https://github.com/Kadjiru/ATX/releases/tag/v1.0.9">View release on GitHub <span aria-hidden="true">↗</span></a>
+        <a class="release-link" href="https://github.com/Kadjiru/ATX/releases/tag/v1.0.9">View release on GitHub</a>
       </article>
       <article class="release" id="release-1-0-8">
         <header class="release-header">
@@ -381,7 +374,7 @@
           <div><dt>Five color palettes</dt><dd>Choose Atreia, Abyss, Ember, Frost, or Graphite.</dd></div>
           <div><dt>Separate HUD appearance</dt><dd>In Settings → Appearance, choose separate themes or select “Match app” for the HUD. Applying themes updates open windows immediately and saves your selection.</dd></div>
         </dl>
-        <a class="release-link" href="https://github.com/Kadjiru/ATX/releases/tag/v1.0.8-beta">View release on GitHub <span aria-hidden="true">↗</span></a>
+        <a class="release-link" href="https://github.com/Kadjiru/ATX/releases/tag/v1.0.8-beta">View release on GitHub</a>
       </article>
       <article class="release" id="release-1-0-7">
         <header class="release-header">
@@ -395,7 +388,7 @@
           <div><dt>Pet details</dt><dd>Cards show icons for the five families and separate sections for habitats, ownership bonuses, and upgrade costs. Special pets show the acquisition requirements listed in the catalog.</dd></div>
           <div><dt>Training guide and filters</dt><dd>The training guide is organized into tiles. Search and family filters work in both Russian and English.</dd></div>
         </dl>
-        <a class="release-link" href="https://github.com/Kadjiru/ATX/releases/tag/v1.0.7-beta">View release on GitHub <span aria-hidden="true">↗</span></a>
+        <a class="release-link" href="https://github.com/Kadjiru/ATX/releases/tag/v1.0.7-beta">View release on GitHub</a>
       </article>
       <article class="release" id="release-1-0-6">
         <header class="release-header">
@@ -409,7 +402,7 @@
           <div><dt>Temporary overlay controls</dt><dd>Hold <kbd>Alt</kbd> to use the buttons on a locked combat HUD or minimap, or drag the window by its title bar.</dd></div>
           <div><dt>Return control to the game</dt><dd>Releasing <kbd>Alt</kbd> restores click-through. The shortcut works in all three combat HUD modes.</dd></div>
         </dl>
-        <a class="release-link" href="https://github.com/Kadjiru/ATX/releases/tag/v1.0.6-beta">View release on GitHub <span aria-hidden="true">↗</span></a>
+        <a class="release-link" href="https://github.com/Kadjiru/ATX/releases/tag/v1.0.6-beta">View release on GitHub</a>
       </article>
       <article class="release" id="release-1-0-5">
         <header class="release-header">
@@ -423,7 +416,7 @@
           <div><dt>Translated sections</dt><dd>English is available in the main window, HUDs, atlas, built-in guides, reference pages, and update dialogs.</dd></div>
           <div><dt>How to switch</dt><dd>Open Settings → Language, choose English, save, and restart ARX. Existing user notes and saved reports keep their original text.</dd></div>
         </dl>
-        <a class="release-link" href="https://github.com/Kadjiru/ATX/releases/tag/v1.0.5-beta">View release on GitHub <span aria-hidden="true">↗</span></a>
+        <a class="release-link" href="https://github.com/Kadjiru/ATX/releases/tag/v1.0.5-beta">View release on GitHub</a>
       </article>
       <article class="release" id="release-1-0-4">
         <header class="release-header">
@@ -437,7 +430,7 @@
           <div><dt>Driver for combat tracking</dt><dd>If Npcap is missing, ARX can download the official driver installer, verify its checksum, and launch the Npcap setup wizard.</dd></div>
           <div><dt>Driver installation is optional</dt><dd>You can still use the atlas, reference material, and saved reports. If ARX is already installed and you need Npcap, close the app and run the new installer manually.</dd></div>
         </dl>
-        <a class="release-link" href="https://github.com/Kadjiru/ATX/releases/tag/v1.0.4-beta">View 1.0.4 beta on GitHub <span aria-hidden="true">↗</span></a>
+        <a class="release-link" href="https://github.com/Kadjiru/ATX/releases/tag/v1.0.4-beta">View 1.0.4 beta on GitHub</a>
       </article>
       <article class="release">
         <header class="release-header">
@@ -453,7 +446,7 @@
           <div><dt>Progress from confirmed wins</dt><dd>Link a goal to an expedition. Confirmed wins count toward the goal for that character and server.</dd></div>
           <div><dt>Interface updates</dt><dd>ARX shows release notes after updating. You can reopen them in the update settings. The app and installer have a new icon in multiple sizes for Windows.</dd></div>
         </dl>
-        <a class="release-link" href="https://github.com/Kadjiru/ATX/releases">All releases on GitHub <span aria-hidden="true">↗</span></a>
+        <a class="release-link" href="https://github.com/Kadjiru/ATX/releases">All releases on GitHub</a>
       </article>
     </section>
     <section class="wrap downloads" id="links" aria-labelledby="links-title">
@@ -463,28 +456,28 @@
         <article id="download">
           <div>
             <h3>Stable</h3>
-            <p><span data-release-version="stable">ARX 1.0.14 Stable</span> for Windows x64</p>
-            <p>Detailed offline maps, saved routes, and fixes to character and party identification.</p>
+            <p><span data-release-version="stable">ARX 1.2.1 Stable</span> for Windows x64</p>
+            <p>Citadel by default, complete interface themes, ten palettes, detailed maps, and boss combat statistics.</p>
           </div>
           <div class="download-actions">
-            <a class="button primary" href="https://github.com/Kadjiru/ATX/releases/download/v1.0.14/ARX-Setup-1.0.14.exe" data-channel="stable" data-download="installer">EXE installer <span aria-hidden="true">↓</span></a>
-            <a class="button secondary" href="https://github.com/Kadjiru/ATX/releases/download/v1.0.14/ARX-1.0.14-win-x64.zip" data-channel="stable" data-download="portable">Portable ZIP <span aria-hidden="true">↓</span></a>
+            <a class="button primary" href="https://github.com/Kadjiru/ATX/releases/download/v1.2.1/ARX-Setup-1.2.1.exe" data-channel="stable" data-download="installer">EXE installer</a>
+            <a class="button secondary" href="https://github.com/Kadjiru/ATX/releases/download/v1.2.1/ARX-1.2.1-win-x64.zip" data-channel="stable" data-download="portable">Portable ZIP</a>
           </div>
         </article>
         <article>
           <div>
             <h3>Beta</h3>
-            <p><span data-release-version="beta">ARX 1.1.14 Beta</span> for Windows x64</p>
-            <p>Nine palettes, three interface styles, a linked loot log and crafting calculator, recalibrated Altgard maps, and boss-only combat measurements. Beta builds may contain bugs.</p>
+            <p><span data-release-version="beta">ARX 1.1.18 Beta</span> for Windows x64</p>
+            <p>Missing-material routes, personal gathering locations, boss artwork filters, and reminders with the ARX chime. Beta builds may contain bugs.</p>
           </div>
           <div class="download-actions">
-            <a class="button secondary" href="https://github.com/Kadjiru/ATX/releases/download/v1.1.14-beta/ARX-Beta-Setup-1.1.14-beta.exe" data-channel="beta" data-download="installer">EXE installer <span aria-hidden="true">↓</span></a>
-            <a class="button secondary" href="https://github.com/Kadjiru/ATX/releases/download/v1.1.14-beta/ARX-1.1.14-beta-win-x64.zip" data-channel="beta" data-download="portable">Portable ZIP <span aria-hidden="true">↓</span></a>
+            <a class="button secondary" href="https://github.com/Kadjiru/ATX/releases/download/v1.1.18-beta/ARX-Beta-Setup-1.1.18-beta.exe" data-channel="beta" data-download="installer">EXE installer</a>
+            <a class="button secondary" href="https://github.com/Kadjiru/ATX/releases/download/v1.1.18-beta/ARX-1.1.18-beta-win-x64.zip" data-channel="beta" data-download="portable">Portable ZIP</a>
           </div>
         </article>
         <article id="steam">
           <div><h3>Steam guide</h3><p>ARX Community guide in Russian</p></div>
-          <a class="button primary" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3837440685">Open Steam guide <span aria-hidden="true">↗</span></a>
+          <a class="button primary" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3837440685">Open Steam guide</a>
         </article>
       </div>
     </section>
@@ -497,9 +490,9 @@
       <p>ARX is provided for informational and analytical purposes only. It is not an official NCSOFT product.</p>
     </section>
     <div class="footer">
-    <a class="brand" href="#top" aria-label="ARX home"><img src="assets/arx.svg" width="27" height="27" alt=""> ARX</a>
+    <a class="brand" href="#top" aria-label="ARX home"><img src="assets/arx.svg?v=2" width="27" height="27" alt=""> ARX</a>
     <p>Aion 2 Global companion · Windows x64</p>
-    <a href="#top">Back to top ↑</a>
+    <a href="#top">Back to top</a>
     </div>
   </footer>
 </body>
