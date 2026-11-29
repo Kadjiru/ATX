@@ -38,14 +38,14 @@
           <p class="hero-text">Следите за DPS в бою, разбирайте попытки на боссах и отмечайте маршруты в атласе Атреи.</p>
           <p class="download-count">Загрузок ARX на GitHub: <output id="download-count" data-unavailable="временно недоступны">проверяем…</output></p>
           <div class="actions">
-            <a class="button primary" href="https://github.com/Kadjiru/ATX/releases/download/v1.0.12/ARX-Setup-1.0.12.exe" data-channel="stable" data-download="installer">Скачать ARX <span aria-hidden="true">↓</span></a>
+            <a class="button primary" href="https://github.com/Kadjiru/ATX/releases/download/v1.0.14/ARX-Setup-1.0.14.exe" data-channel="stable" data-download="installer">Скачать ARX <span aria-hidden="true">↓</span></a>
             <a class="button secondary" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3837440685">Steam-гайд <span aria-hidden="true">↗</span></a>
           </div>
-          <p class="platform"><strong data-release-version="stable">ARX 1.0.12 Stable</strong> <span></span> WINDOWS x64 <span></span> GPL-3.0</p>
+          <p class="platform"><strong data-release-version="stable">ARX 1.0.14 Stable</strong> <span></span> WINDOWS x64 <span></span> GPL-3.0</p>
         </div>
         <figure class="hero-shot">
-          <img src="assets/analysis-118-full-ru.png" width="1340" height="900" alt="Боевой отчёт ARX с графиком урона и статистикой группы">
-          <figcaption><span class="dot"></span> Разбор боя <span class="caption-note">Демонстрация · 1.1.8 Beta</span></figcaption>
+          <img src="assets/analysis-1113-ru.png" width="1340" height="900" alt="Боевой отчёт ARX с графиком урона и статистикой группы">
+          <figcaption><span class="dot"></span> Разбор боя <span class="caption-note">Демонстрация · 1.1.13 Beta</span></figcaption>
         </figure>
       </div>
     </section>
@@ -61,7 +61,7 @@
         <article>
           <p class="feature-index">02 / ОТЧЁТЫ</p>
           <h3>Разбор по секундам</h3>
-          <p>Выделяйте интервал на графике боя или находите пик за 5 секунд. В полном отчёте доступны урон по навыкам, лечение, HPS, критические удары и атаки со спины.</p>
+          <p>Выделяйте интервал на графике боя или находите пик за 5 секунд. Разбирайте урон по навыкам, критические удары и атаки со спины. В Beta 1.1.13 доступен отдельный раздел наблюдаемого лечения; недоступные данные для выбранного интервала или цели обозначаются явно.</p>
         </article>
         <article>
           <p class="feature-index">03 / ЗАБЕГИ</p>
@@ -70,28 +70,37 @@
         </article>
       </div>
     </section>
+    <section class="wrap features" aria-labelledby="support-title">
+      <p class="eyebrow">НОВОЕ В BETA 1.1.13</p>
+      <h2 id="support-title">Наблюдаемая поддержка группы</h2>
+      <div class="feature-grid">
+        <article><h3>Лечение по участникам и навыкам</h3><p>Откройте разбор боя: раздел поддержки показывает полученные события лечения и их количество. Режим «Я» и состав выбранного отчёта учитываются при детализации.</p></article>
+        <article><h3>Анонимный экспорт</h3><p>В экспорт без имён включены наблюдаемые события поддержки без имён, серверов и ID персонажей. Боевой HUD по-прежнему показывает DPS и урон.</p></article>
+        <article><h3>Понятные границы данных</h3><p>Суммы могут быть неполными. Получатели, избыточное лечение, щиты и uptime не определяются. Для интервала или цели недоступные данные обозначены явно, без подстановки итогов за весь бой.</p></article>
+      </div>
+    </section>
     <section class="world" aria-labelledby="world-title">
       <div class="wrap split">
         <div class="world-copy">
           <p class="eyebrow"><span class="dot"></span> МИР И СЕССИЯ</p>
           <h2 id="world-title">Атрея под рукой</h2>
           <dl class="detail-list">
-            <div><dt>Атлас и миникарта</dt><dd>Ищите точки на русском или английском, отмечайте находки и собирайте маршрут. Передайте выбранную точку из атласа в миникарту поверх игры.</dd></div>
+            <div><dt>Атлас и миникарта</dt><dd>В Stable 1.0.14 доступны подробные офлайн-карты Альтгарда, Бертрона и Нижней Бездны с отдельным дорожным слоем. Ищите точки на русском или английском, отмечайте находки и сохраняйте маршруты для каждой зоны и слоя. Маршрут виден и в миникарте поверх игры. Другие зоны пока используют приближённый рельеф.</dd></div>
             <div><dt>Мировые боссы</dt><dd>Вынесите таймер выбранного босса в отдельный HUD. Когда ARX получает время от игры, можно включить звуковое напоминание.</dd></div>
             <div><dt>Прогресс и задачи</dt><dd>Ведите дневные и недельные счётчики, список задач и журнал кина. Подтверждённая победа засчитывается в привязанную цель экспедиции.</dd></div>
           </dl>
         </div>
         <figure class="map-shots">
-          <img class="atlas" src="assets/atlas-118-full-ru.png" width="1340" height="900" loading="lazy" alt="Атлас ARX с телепортами Альтгарда">
-          <img class="minimap" src="assets/hud-atlas-118-full-ru.png" width="388" height="500" loading="lazy" alt="Миникарта ARX с выбранной точкой в Альтгарде">
-          <figcaption>Атлас и миникарта · 1.1.8 Beta</figcaption>
+          <img class="atlas" src="assets/atlas-1113-ru.png" width="1340" height="900" loading="lazy" alt="Атлас ARX с телепортами Альтгарда">
+          <img class="minimap" src="assets/hud-atlas-1113-ru.png" width="388" height="500" loading="lazy" alt="Миникарта ARX с выбранной точкой в Альтгарде">
+          <figcaption>Атлас и миникарта · 1.1.13 Beta</figcaption>
         </figure>
       </div>
     </section>
     <section class="wrap split reference" aria-labelledby="reference-title">
       <figure class="reference-shot">
-        <img src="assets/pets-118-full-ru.png" width="1340" height="900" loading="lazy" alt="Карточка питомца с регионами, бонусами и стоимостью улучшений">
-        <figcaption>Цели и карточки питомцев · 1.1.8 Beta</figcaption>
+        <img src="assets/pets-1113-ru.png" width="1340" height="900" loading="lazy" alt="Карточка питомца с регионами, бонусами и стоимостью улучшений">
+        <figcaption>Цели и карточки питомцев · 1.1.13 Beta</figcaption>
       </figure>
       <div>
         <p class="eyebrow"><span class="dot"></span> СПРАВОЧНИК</p>
@@ -106,8 +115,8 @@
     </section>
     <section class="wrap split reference" aria-labelledby="appearance-title">
       <figure class="reference-shot">
-        <img src="assets/settings-118-full-ru.png" width="1340" height="900" loading="lazy" alt="Настройки ARX с выбором темы, языка и параметров боевого HUD">
-        <figcaption>Оформление, язык и HUD · 1.1.8 Beta</figcaption>
+        <img src="assets/settings-1113-ru.png" width="1340" height="900" loading="lazy" alt="Настройки ARX с выбором темы, языка и параметров боевого HUD">
+        <figcaption>Оформление, язык и HUD · 1.1.13 Beta</figcaption>
       </figure>
       <div>
         <p class="eyebrow"><span class="dot"></span> НАСТРОЙКИ</p>
@@ -121,8 +130,8 @@
     </section>
     <section class="wrap split reference" aria-labelledby="rift-title">
       <figure class="reference-shot">
-        <img src="assets/hud-rift-118-full-ru.png" width="365" height="193" loading="lazy" alt="HUD пространственного разлома с примером отсчёта и времени открытия">
-        <figcaption>Пример отсчёта по расписанию · 1.1.8 Beta</figcaption>
+        <img src="assets/hud-rift-1113-ru.png" width="365" height="193" loading="lazy" alt="HUD пространственного разлома с примером отсчёта и времени открытия">
+        <figcaption>Пример отсчёта по расписанию · 1.1.13 Beta</figcaption>
       </figure>
       <div>
         <p class="eyebrow"><span class="dot"></span> СОБЫТИЯ</p>
@@ -132,12 +141,12 @@
     </section>
     <section class="wrap split reference" aria-labelledby="network-title">
       <figure class="reference-shot">
-        <img src="assets/network-connection-118-full-ru.png" width="1340" height="900" loading="lazy" alt="Вкладка подключения в ARX 1.1.8 Beta">
-        <figcaption>Подключение · 1.1.8 Beta</figcaption>
+        <img src="assets/network-connection-1113-ru.png" width="1340" height="900" loading="lazy" alt="Вкладка подключения в ARX 1.1.13 Beta">
+        <figcaption>Подключение · 1.1.13 Beta</figcaption>
       </figure>
       <div>
         <h2 id="network-title">SOCKS5 внутри ARX Beta</h2>
-        <p class="network-copy">В Beta 1.1.8 SOCKS5 передаёт TCP и UDP через встроенные tun2socks и Wintun. Во вкладке «Подключение» доступны бесплатный список Proxifly, выбор страны и ручной ввод IPv4 и порта для узлов без логина и пароля.</p>
+        <p class="network-copy">Начиная с Beta 1.1.8, SOCKS5 передаёт TCP и UDP через встроенные tun2socks и Wintun. Во вкладке «Подключение» доступны бесплатный список Proxifly, выбор страны и ручной ввод IPv4 и порта для узлов без логина и пароля.</p>
         <ol class="network-steps">
           <li>Откройте «Подключение» и выберите «SOCKS5 · TCP + UDP».</li>
           <li>Нажмите «Обновить бесплатные узлы», выберите страну и узел либо введите адрес вручную. Подбор проверяет до шести адресов за раз.</li>
@@ -165,6 +174,62 @@
     <section class="wrap changelog" id="changelog" aria-labelledby="changelog-title">
       <p class="eyebrow"><span class="dot"></span> ИСТОРИЯ ВЕРСИЙ</p>
       <h2 id="changelog-title">Что нового</h2>
+      <article class="release" id="release-1-1-13">
+        <header class="release-header">
+          <div><p class="feature-index">ARX 1.1.13 BETA</p><h3>Лечение и поддержка группы</h3></div>
+          <time datetime="2026-11-29">29 ноября 2026</time>
+        </header>
+        <p>В разборе боя появился раздел наблюдаемого лечения по участникам и навыкам с числом полученных событий. Детализация учитывает режим «Я» и состав выбранного отчёта. Анонимный экспорт включает поддержку без имён, серверов и ID персонажей. Отсутствующие данные обозначаются явно; агрегаты за бой не выдаются за лечение выбранного интервала или цели. Суммы могут быть неполными: получатели, щиты и uptime по этим данным не определяются.</p>
+        <a class="release-link" href="https://github.com/Kadjiru/ATX/releases/tag/v1.1.13-beta">Релиз на GitHub</a>
+      </article>
+      <article class="release" id="release-1-0-14">
+        <header class="release-header">
+          <div><p class="feature-index">ARX 1.0.14 STABLE</p><h3>Подробные карты и состав боя</h3></div>
+          <time datetime="2026-11-29">29 ноября 2026</time>
+        </header>
+        <p>В Stable добавлены детальные офлайн-карты Альтгарда, Бертрона и Нижней Бездны, дорожный слой, подписи и поиск. Сохранённые маршруты видны в миникарте, объекты показаны отдельными метками. Исправлено определение своего персонажа при переходе между серверами; группа восстанавливается по проверенным статусам, завершённый бой сохраняет измеренный состав. HUD различает ожидание состава, уточнение участников и последний бой. Старые отчёты сохраняются; исправления захвата действуют для новых измерений.</p>
+        <a class="release-link" href="https://github.com/Kadjiru/ATX/releases/tag/v1.0.14">Релиз на GitHub</a>
+      </article>
+      <article class="release" id="release-1-1-12">
+        <header class="release-header">
+          <div><p class="feature-index">ARX 1.1.12 BETA</p><h3>Отдельные метки на карте</h3></div>
+          <time datetime="2026-11-29">29 ноября 2026</time>
+        </header>
+        <p>Из атласа и миникарты убраны крупные круги со счётчиками точек. Нажатие на отдельную метку открывает сведения об объекте. Подписи, фильтры, маршруты и прогресс сохранены.</p>
+        <a class="release-link" href="https://github.com/Kadjiru/ATX/releases/tag/v1.1.12-beta">Релиз на GitHub</a>
+      </article>
+      <article class="release" id="release-1-1-11">
+        <header class="release-header">
+          <div><p class="feature-index">ARX 1.1.11 BETA</p><h3>Офлайн-карты и переходы между серверами</h3></div>
+          <time datetime="2026-11-29">29 ноября 2026</time>
+        </header>
+        <p>Подробные игровые тайлы Альтгарда, Бертрона и Нижней Бездны доступны в атласе и миникарте; дороги включаются отдельным слоем. Другие зоны пока используют приближённый рельеф. Улучшены захват начальных данных персонажа при смене сервера и привязка завершённых боёв к собственному составу. Смена зоны скрывает старые строки живого HUD, а отчёт без определённого своего участника помечается как неполный. Пропущенные данные старых отчётов не восстанавливаются оценками.</p>
+        <a class="release-link" href="https://github.com/Kadjiru/ATX/releases/tag/v1.1.11-beta">Релиз на GitHub</a>
+      </article>
+      <article class="release" id="release-1-1-10">
+        <header class="release-header">
+          <div><p class="feature-index">ARX 1.1.10 BETA</p><h3>Восстановление группы и маршруты</h3></div>
+          <time datetime="2026-11-29">29 ноября 2026</time>
+        </header>
+        <p>Текущий состав уточняется по проверенным статусам участников; ближайшие игроки не добавляются в группу. В атласе появились места появления мировых боссов, подписи, координаты курсора, поиск и прогресс по категориям. Маршруты сохраняются отдельно для зоны и слоя и отображаются в HUD. Расстояния считаются по прямой без учёта препятствий. Круги группировки из этого выпуска удалены в 1.1.12.</p>
+        <a class="release-link" href="https://github.com/Kadjiru/ATX/releases/tag/v1.1.10-beta">Релиз на GitHub</a>
+      </article>
+      <article class="release" id="release-1-0-13">
+        <header class="release-header">
+          <div><p class="feature-index">ARX 1.0.13 STABLE</p><h3>Исправления статистики в Stable</h3></div>
+          <time datetime="2026-11-27">27 ноября 2026</time>
+        </header>
+        <p>В стабильную ветку перенесены исправления повторного учёта кадров, расчёта DPS группы, неполных составов и урона питомцев из Beta 1.1.9. Кнопка ↻ переоткрывает захват без сброса накопленного урона; для закреплённого HUD удерживайте Alt. Исправлена высота минимального HUD. История сохранена, исправления применяются к новым измерениям. Новые способы подключения из Beta в этот выпуск не входят.</p>
+        <a class="release-link" href="https://github.com/Kadjiru/ATX/releases/tag/v1.0.13">Релиз на GitHub</a>
+      </article>
+      <article class="release" id="release-1-1-9">
+        <header class="release-header">
+          <div><p class="feature-index">ARX 1.1.9 BETA</p><h3>Точнее DPS и обновление захвата</h3></div>
+          <time datetime="2026-11-27">27 ноября 2026</time>
+        </header>
+        <p>Исправлены дубликаты кадров из разных потоков, расчёт DPS по времени ударов группы, неполные составы, разделение одноимённых персонажей разных серверов и перенос полного урона питомцев владельцу. Во всех режимах HUD добавлена кнопка ↻ для обновления захвата без сброса урона. Кнопка не запрашивает данные у игры; состав уточняется по новым пакетам. Ошибки уже сохранённых отчётов не исправляются без исходных данных.</p>
+        <a class="release-link" href="https://github.com/Kadjiru/ATX/releases/tag/v1.1.9-beta">Релиз на GitHub</a>
+      </article>
       <article class="release" id="release-1-1-8">
         <header class="release-header">
           <div><p class="feature-index">ARX 1.1.8 BETA</p><h3>SOCKS5 с передачей TCP и UDP</h3></div>
@@ -261,8 +326,8 @@
         </header>
         <p>При первом запуске мастер проверяет Npcap, сетевые адаптеры и обнаружение игры. Его можно снова открыть в настройках подключения Aion 2. Диагностика объясняет статус, позволяет скопировать сводку и просмотреть JSON.</p>
         <figure class="reference-shot release-preview">
-          <img src="assets/connection-118-full-ru.png" width="620" height="620" loading="lazy" alt="Мастер подключения к Aion 2 с открытым предпросмотром диагностики">
-          <figcaption>Диагностика подключения в 1.1.8 Beta</figcaption>
+          <img src="assets/connection-1113-ru.png" width="620" height="620" loading="lazy" alt="Мастер подключения к Aion 2 с открытым предпросмотром диагностики">
+          <figcaption>Диагностика подключения в 1.1.13 Beta</figcaption>
         </figure>
         <a class="release-link" href="https://github.com/Kadjiru/ATX/releases/tag/v1.1.1-beta">Релиз на GitHub <span aria-hidden="true">↗</span></a>
       </article>
@@ -382,23 +447,23 @@
         <article id="download">
           <div>
             <h3>Stable</h3>
-            <p><span data-release-version="stable">ARX 1.0.12 Stable</span> для Windows x64</p>
-            <p>Стабильный канал для повседневной игры.</p>
+            <p><span data-release-version="stable">ARX 1.0.14 Stable</span> для Windows x64</p>
+            <p>Подробные офлайн-карты, сохранённые маршруты и исправления определения персонажа и группы.</p>
           </div>
           <div class="download-actions">
-            <a class="button primary" href="https://github.com/Kadjiru/ATX/releases/download/v1.0.12/ARX-Setup-1.0.12.exe" data-channel="stable" data-download="installer">Установщик EXE <span aria-hidden="true">↓</span></a>
-            <a class="button secondary" href="https://github.com/Kadjiru/ATX/releases/download/v1.0.12/ARX-1.0.12-win-x64.zip" data-channel="stable" data-download="portable">Портативный ZIP <span aria-hidden="true">↓</span></a>
+            <a class="button primary" href="https://github.com/Kadjiru/ATX/releases/download/v1.0.14/ARX-Setup-1.0.14.exe" data-channel="stable" data-download="installer">Установщик EXE <span aria-hidden="true">↓</span></a>
+            <a class="button secondary" href="https://github.com/Kadjiru/ATX/releases/download/v1.0.14/ARX-1.0.14-win-x64.zip" data-channel="stable" data-download="portable">Портативный ZIP <span aria-hidden="true">↓</span></a>
           </div>
         </article>
         <article>
           <div>
             <h3>Beta</h3>
-            <p><span data-release-version="beta">ARX 1.1.8 Beta</span> для Windows x64</p>
-            <p>Фильтры отчётов, быстрые таймеры и голосовые напоминания. Возможны ошибки.</p>
+            <p><span data-release-version="beta">ARX 1.1.13 Beta</span> для Windows x64</p>
+            <p>Новый разбор наблюдаемого лечения по участникам и навыкам, анонимный экспорт поддержки и инструменты подключения. Возможны ошибки.</p>
           </div>
           <div class="download-actions">
-            <a class="button secondary" href="https://github.com/Kadjiru/ATX/releases/download/v1.1.8-beta/ARX-Beta-Setup-1.1.8-beta.exe" data-channel="beta" data-download="installer">Установщик EXE <span aria-hidden="true">↓</span></a>
-            <a class="button secondary" href="https://github.com/Kadjiru/ATX/releases/download/v1.1.8-beta/ARX-1.1.8-beta-win-x64.zip" data-channel="beta" data-download="portable">Портативный ZIP <span aria-hidden="true">↓</span></a>
+            <a class="button secondary" href="https://github.com/Kadjiru/ATX/releases/download/v1.1.13-beta/ARX-Beta-Setup-1.1.13-beta.exe" data-channel="beta" data-download="installer">Установщик EXE <span aria-hidden="true">↓</span></a>
+            <a class="button secondary" href="https://github.com/Kadjiru/ATX/releases/download/v1.1.13-beta/ARX-1.1.13-beta-win-x64.zip" data-channel="beta" data-download="portable">Портативный ZIP <span aria-hidden="true">↓</span></a>
           </div>
         </article>
         <article id="steam">
